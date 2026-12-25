@@ -93,4 +93,4 @@ More on each project is on the [projects page](https://sheffield-chip-design-tea
 
 ## Reusing our work
 
-Most of our hardware is released under Apache 2.0, and our website and guides under CC BY 4.0. Check the `LICENSE` file in each repository. If you use something of ours, please credit SHaRC and tell us about it.
+Most of our hardware is released under Apache 2.0 and our guides under CC BY 4.0. Our website is © SHaRC, all rights reserved. Check the `LICENSE` file in each repository. If you use something of ours, please credit SHaRC and tell us about it.

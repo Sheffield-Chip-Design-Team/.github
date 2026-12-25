@@ -28,7 +28,7 @@ Open an issue in the repository it concerns. Say what you did, what you expected
 
 ## Licence of your contribution
 
-By contributing, you agree that your work is released under the licence of the repository you contribute to (see its `LICENSE` file). Most SHaRC hardware is Apache 2.0. Our website and guides are CC BY 4.0.
+By contributing, you agree that your work is released under the licence of the repository you contribute to (see its `LICENSE` file). Most SHaRC hardware is Apache 2.0 and our guides are CC BY 4.0. Our website is all rights reserved.
 
 ## Behaviour
 
