@@ -1,0 +1,30 @@
+name: Bug or problem
+description: Something is broken, wrong or does not build
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem, and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: The exact commands, files or steps. Paste any error messages or logs.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: tools
+    attributes:
+      label: Tools and versions
+      description: Operating system, and the simulator, synthesis or other tools involved.
+      placeholder: "Ubuntu 24.04, Icarus Verilog 12, cocotb 1.9"
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Screenshots, waveforms, links or ideas about the cause.
